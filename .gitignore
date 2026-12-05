@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# IDE / Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+pyrefly.toml
