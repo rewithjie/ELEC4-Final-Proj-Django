@@ -78,7 +78,6 @@ class TeacherForm(PlaceholderFormMixin, forms.ModelForm):
             "mrjr_email",
             "mrjr_department",
             "mrjr_subject",
-            "mrjr_years_experience",
             "mrjr_teacher_id",
         ]
         labels = {
@@ -87,13 +86,11 @@ class TeacherForm(PlaceholderFormMixin, forms.ModelForm):
             "mrjr_email": "Email",
             "mrjr_department": "Department",
             "mrjr_subject": "Subject handled",
-            "mrjr_years_experience": "Years of experience",
             "mrjr_teacher_id": "Teacher ID",
         }
         widgets = {
             "mrjr_name": forms.TextInput(attrs={"placeholder": "Maria Santos"}),
             "mrjr_age": forms.NumberInput(attrs={"placeholder": "e.g. 35"}),
-            "mrjr_years_experience": forms.NumberInput(attrs={"placeholder": "e.g. 10"}),
             "mrjr_email": forms.EmailInput(attrs={"placeholder": "maria@school.edu"}),
             "mrjr_department": forms.TextInput(
                 attrs={"placeholder": "College of Computing"}

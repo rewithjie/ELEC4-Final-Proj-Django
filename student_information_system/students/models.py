@@ -59,13 +59,6 @@ class Teacher(models.Model):
             MaxValueValidator(100, "Age cannot be more than 100."),
         ]
     )
-    mrjr_years_experience = models.IntegerField(
-        default=0,
-        validators=[
-            MinValueValidator(0, "Years of experience cannot be negative."),
-            MaxValueValidator(80, "Years of experience looks too high."),
-        ],
-    )
 
     class Meta:
         ordering = ["id"]

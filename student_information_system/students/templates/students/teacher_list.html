@@ -18,7 +18,6 @@
                 <th>Full name</th>
                 <th>Department</th>
                 <th>Subject</th>
-                <th class="num">Exp.</th>
                 <th>Email</th>
                 <th class="actions-col"><span class="visually-hidden">Actions</span></th>
             </tr>
@@ -30,7 +29,6 @@
                 <td data-label="Name" class="strong">{{ teacher.mrjr_name }}</td>
                 <td data-label="Dept.">{{ teacher.mrjr_department }}</td>
                 <td data-label="Subject"><span class="tag">{{ teacher.mrjr_subject }}</span></td>
-                <td data-label="Experience" class="num">{{ teacher.mrjr_years_experience }} yr{{ teacher.mrjr_years_experience|pluralize }}</td>
                 <td data-label="Email" class="muted">{{ teacher.mrjr_email }}</td>
                 <td class="row-actions">
                     <a href="{% url 'teacher_update' teacher.pk %}" class="btn btn-ghost btn-sm">Edit</a>
@@ -39,7 +37,7 @@
             </tr>
             {% empty %}
             <tr class="empty-row">
-                <td colspan="7">
+                <td colspan="6">
                     No teachers yet. Add the first one.
                 </td>
             </tr>
