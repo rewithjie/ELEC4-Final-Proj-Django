@@ -1,4 +1,3 @@
-from django.core.exceptions import ValidationError
 from django.core.validators import MaxValueValidator, MinValueValidator, RegexValidator
 from django.db import models
 
@@ -70,21 +69,6 @@ class Teacher(models.Model):
 
     class Meta:
         ordering = ["id"]
-
-    def clean(self):
-        super().clean()
-        if (
-            self.mrjr_age is not None
-            and self.mrjr_years_experience is not None
-            and self.mrjr_years_experience > self.mrjr_age - 18
-        ):
-            raise ValidationError(
-                {
-                    "mrjr_years_experience": (
-                        "Experience can't be more than the teacher's age minus 18."
-                    )
-                }
-            )
 
     def __str__(self):
         return f"{self.mrjr_teacher_id} — {self.mrjr_name}"
