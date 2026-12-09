@@ -68,7 +68,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "students",
     "crispy_forms",
-    "crispy_bootstrap5",
+    "crispy_bootstr p5",
 ]
 
 MIDDLEWARE = [
